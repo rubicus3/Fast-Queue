@@ -72,13 +72,13 @@
             let password_btn = document.getElementById("show_password_btn");
             let password_text = document.getElementById('password');
 
-            password_text.style.display = (password_btn.innerText === "Показать пароль") ? 'none' : 'block'
+            password_text.style.display = (password_btn.innerText === "Показать пароль") ? 'none' : 'none'
 
             password_btn.innerText = "Показать пароль";
 
             password_btn.addEventListener('click', () => {
                 password_btn.innerText = (password_btn.innerText === "Показать пароль") ? 'Скрыть пароль' : 'Показать пароль'
-                password_text.style.display = (password_btn.innerText === "Показать пароль") ? 'none' : 'block'
+                password_text.style.display = (password_btn.innerText === "Показать пароль") ? 'none' : 'none'
             })
         });
     </script>

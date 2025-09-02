@@ -9,6 +9,7 @@ from .models import Queue
 def index(request):
     query = request.GET.get('search_request', '')
     if query:
+        query = " "
         queues = Queue.objects.filter(keyword__icontains=query)
     else:
         queues = Queue.objects.all()
@@ -92,7 +93,7 @@ def queue_page_view_join(request, queue_id):
     if queue.password:
         return render(
             request,
-            'queue_app/queue_password_enter.html',
+            'queueе_app/queue_password_enter.html',
             {
                 'user': request.user,
                 'queue': queue,
